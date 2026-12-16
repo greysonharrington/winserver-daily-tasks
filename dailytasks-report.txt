@@ -1,0 +1,30 @@
+﻿DAILY SYSTEM REPORT
+Timestamp: 12/15/2026 21:59:40
+Hostname: GH-S1
+Uptime: 0 days, 0 hours
+Domain Controller: True
+DNS Service: Running
+
+DISK SPACE
+C: Free: 64.01 GB
+
+MEMORY
+Total: 2 GB
+Free: 0.39 GB
+
+RECENT EVENT LOG ERRORS
+12/15/2026 21:54:51: The previous system shutdown at 12:52:22 AM on ‎12/‎11/‎2026 was unexpected.
+12/11/2026 00:27:19: The system detected an address conflict for IP address 10.179.160.2 with the system having network hardware address 00-0C-29-11-27-FC. Network operations on this system may be disrupted as a result.
+
+RECENTLY CREATED USERS
+LOCKED ACCOUNTS
+RECENTLY DISABLED USERS
+Created in last 7 days:
+None
+Locked accounts:
+None
+Disabled users:
+krbtgt
+Clark Kent
+Greyson
+Vendors
